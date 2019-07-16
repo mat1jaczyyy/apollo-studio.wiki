@@ -1,5 +1,7 @@
-Welcome to the Apollo Studio wiki!
+Welcome to the Apollo Studio Wiki!
 
-Apollo Studio is a work-in-progress MIDI processing DAW for the lightshow aspect of the Novation Launchpads. The core workflow borrows a lot from Ableton Live's concepts and improves upon them. It supports all 3 major OSes (Windows, macOS and Linux).
+Apollo Studio is a standalone editor and live playback engine for Launchpad light effects, inspired by the traditional workflow of Ableton Live. The innovation lies in support for true RGB colors (all 262k of them!), an improved workflow and better resource management.
 
-The core features are mostly finished, with some minor concepts lacking implementations. We have begun beta testing while we work on bringing features and fixing bugs. This is currently usable by an end-user and backwards-compatible, which means long-term work on projects is possible.
+It's the result of Launchpadders wanting a better way to create and perform Launchpad covers. A great deal of effort has been put into making Apollo Studio fun and easy to use, yet at the same time capable of helping you create lightshows with unlimited depth and sophistication.
+
+We hope you enjoy using Apollo Studio and that it enhances your creative process.
