@@ -1,4 +1,4 @@
-## Welcome to the Apollo Studio Wiki!
+### Welcome to the Apollo Studio Wiki!
 
 Apollo Studio is a standalone editor and live playback engine for Launchpad light effects, inspired by the traditional workflow of Ableton Live. The innovation lies in support for true RGB colors (all 262k of them!), an improved workflow and better resource management.
 
