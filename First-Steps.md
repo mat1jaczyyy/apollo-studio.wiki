@@ -1,0 +1,1 @@
+We recommend that you read the Apollo Concepts page, which encapsulates everything that Apollo Studio is and can do. The remaining pages serve as an in-depth reference for the material introduced in Apollo Concepts.
