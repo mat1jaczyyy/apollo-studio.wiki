@@ -6,4 +6,4 @@ It's the result of Launchpadders wanting a better way to create and perform Laun
 
 We hope you enjoy using Apollo Studio and that it enhances your creative process.
 
-![Cover](../../raw/master/Assets/cover/cover.png)
+![Cover](../raw/master/Assets/cover/cover.png)
