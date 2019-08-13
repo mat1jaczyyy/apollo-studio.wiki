@@ -6,4 +6,6 @@ It's the result of Launchpadders wanting a better way to create and perform Laun
 
 We hope you enjoy using Apollo Studio and that it enhances your creative process.
 
+If you prefer a video guide, check out the [Apollo Studio YouTube playlist](https://www.youtube.com/playlist?list=PLKC4R3X00beY0aB_f_ZIa3shqJX7do4mH).
+
 ![Cover](../raw/master/Assets/cover/cover.png)
