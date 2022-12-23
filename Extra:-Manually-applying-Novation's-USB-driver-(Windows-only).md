@@ -2,7 +2,7 @@ In some cases, Microsoft's default USB audio driver can stay as the preferred dr
 
 After having installed it regularly, you can double-check if it's actively being used for your device by opening the Device Manager:
 
-![](https://user-images.githubusercontent.com/13300194/209408728-d3512dc6-e38f-4909-bc6f-1b4156cbc566.png)
+![image](https://user-images.githubusercontent.com/13300194/209409440-7c29ff5b-4828-4cf7-9c67-d6c8c9a5aa22.png)
 
 You should see your Launchpad device under `Sound, video and game controllers`. Right-click it to open the Properties dialog.
 
