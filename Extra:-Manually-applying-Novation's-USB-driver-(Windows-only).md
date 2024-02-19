@@ -1,4 +1,4 @@
-In some cases, Microsoft's default USB audio driver can stay as the preferred driver for a Launchpad device, even after Novation's USB driver has been reinstalled over. Using Apollo Studio is much better with Novation's USB driver (and is required for use with a DAW), so Apollo Studio will require it to be installed, but it is not possible for Apollo Studio to check whether it's active for any specific MIDI device.
+In some cases, Microsoft's default USB audio driver can stay as the preferred driver for a Launchpad device, even after [Novation's USB driver](https://raw.githubusercontent.com/mat1jaczyyy/apollo-studio/master/Publish/novationusbmidi.exe) has been reinstalled over. Using Apollo Studio is much better with Novation's USB driver (and is required for use with a DAW), so Apollo Studio will require it to be installed, but it is not possible for Apollo Studio to check whether it's active for any specific MIDI device.
 
 After having installed it regularly, you can double-check if it's actively being used for your device by opening the Device Manager:
 
