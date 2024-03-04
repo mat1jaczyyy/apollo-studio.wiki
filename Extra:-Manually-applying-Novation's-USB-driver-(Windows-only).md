@@ -6,7 +6,7 @@ After having installed it regularly, you can double-check if it's actively being
 
 You should see your Launchpad device under `Sound, video and game controllers`. Right-click it to open the Properties dialog.
 
-![Sound, video and game controllers](https://cdn.discordapp.com/attachments/433987864091426817/667555362911813632/unknown.png)
+![Sound, video and game controllers](https://github.com/mat1jaczyyy/apollo-studio/assets/13300194/cc566339-ef21-4939-84f6-bc24822fe73e)
 
 Navigate to the `Driver` tab, and check the Digital Signer of your Launchpad. If it reads `Focusrite Audio Engineering Ltd`, you're using Novation's USB driver and the version can be seen above. If it reads `Microsoft Windows`, you're using the undesirable Microsoft USB audio driver.
 
