@@ -2,16 +2,16 @@ In some cases, Microsoft's default USB audio driver can stay as the preferred dr
 
 After having installed it regularly, you can double-check if it's actively being used for your device by opening the Device Manager:
 
-![image](https://user-images.githubusercontent.com/13300194/209409440-7c29ff5b-4828-4cf7-9c67-d6c8c9a5aa22.png)
+![Device Manager in Windows Search](https://github.com/mat1jaczyyy/apollo-studio/assets/13300194/d817bed3-fa74-4c24-8e46-7d17f7fd2f0d)
 
 You should see your Launchpad device under `Sound, video and game controllers`. Right-click it to open the Properties dialog.
 
-![](https://cdn.discordapp.com/attachments/433987864091426817/667555362911813632/unknown.png)
+![Sound, video and game controllers](https://cdn.discordapp.com/attachments/433987864091426817/667555362911813632/unknown.png)
 
 Navigate to the `Driver` tab, and check the Digital Signer of your Launchpad. If it reads `Focusrite Audio Engineering Ltd`, you're using Novation's USB driver and the version can be seen above. If it reads `Microsoft Windows`, you're using the undesirable Microsoft USB audio driver.
 
-![](https://user-images.githubusercontent.com/13300194/209408967-88aeeca9-1918-49d6-a03c-527238da6954.png)
-![](https://cdn.discordapp.com/attachments/433987864091426817/667555619045376010/unknown.png)
+![Device Properties, Driver tab](https://github.com/mat1jaczyyy/apollo-studio/assets/13300194/6f9dff93-0b95-4871-812f-158c6bbbb1cb)
+![Driver Version](https://github.com/mat1jaczyyy/apollo-studio/assets/13300194/5f395f62-be3e-45fb-92b5-70e26311f50f)
 
 Within the same `Driver` tab, follow these steps to manually update your Launchpad's driver to Novation's USB driver:
 
